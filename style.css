@@ -1,0 +1,205 @@
+/* Base Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #0f0f0f;
+  color: #fff;
+  line-height: 1.6;
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* Navbar */
+.navbar {
+  background-color: black;
+  padding: 1rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #00ffe7;
+}
+
+nav ul {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  justify-content: flex-end;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: #00ffe7;
+}
+
+/* Hero Section */
+.hero {
+  height: 90vh;
+  background-image: url('https://images.unsplash.com/photo-1511707171634-5f897ff02aa9');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 700px;
+  padding: 2rem;
+}
+
+.hero-content h2 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color: #00ffe7;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.btn-primary {
+  background-color: #00ffe7;
+  color: #0f0f0f;
+  padding: 0.75rem 1.5rem;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn-primary:hover {
+  background-color: #00d6c3;
+}
+
+/* Features Section */
+.features {
+  padding: 4rem 2rem;
+  background-image: url('https://images.unsplash.com/photo-1527443154391-507e9dc6c5cc');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  text-align: center;
+}
+
+.features h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #00ffe7;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.feature-card {
+  background-color: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+/* Device Showcase */
+.device-showcase {
+  padding: 3rem 2rem;
+  background-color: grey;
+  text-align: center;
+}
+
+.device-showcase h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #00ffe7;
+}
+
+.device-scroll {
+  display: flex;
+  overflow-x: auto;
+  gap: 1.5rem;
+  padding-bottom: 1rem;
+  scroll-snap-type: x mandatory;
+  height: 600px;
+}
+
+.device-card {
+  max-width: 400px;
+  background-color: #1f1f1f;
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  scroll-snap-align: start;
+  flex-shrink: 0;
+  text-align: center;
+  height: 550px;
+}
+
+.device-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.device-card a{
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.device-card h3 {
+  margin-bottom: 0.5rem;
+  color: #00ffe7;
+}
+
+.btn-info {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background-color: #00ffe7;
+  color: #0f0f0f;
+}
+
+.btn-secondary{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+}
+
+.btn-secondary button{
+  padding: 0.7rem;
+  font-size: 18px;
+  background-color: #00ffe7;
+  font-weight: bolder;
+}
